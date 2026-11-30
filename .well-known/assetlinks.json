@@ -4,5 +4,12 @@
     "namespace": "android_app",
     "package_name": "com.noorquiz.kids2026",
     "sha256_cert_fingerprints": ["23:C8:8B:DD:63:73:87:3F:C4:99:FB:ED:34:50:54:4E:75:23:33:B9:07:50:DA:EA:95:E7:93:21:A6:A1:32:89"]
+  },{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "github.faragmoftah2010_cloud.twa",
+    "sha256_cert_fingerprints": ["B1:7C:CB:EA:2E:18:B6:0D:AA:16:D3:E1:1F:8D:07:12:13:CD:86:0E:01:80:C5:3E:A1:61:A3:02:C5:F5:48:FF"]
   }
-}]
+}
+]
