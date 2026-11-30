@@ -11,8 +11,8 @@
     "relation": ["delegate_permission/common.handle_all_urls"],
     "target": {
       "namespace": "android_app",
-      "package_name": "io.github.faragmoftah2010_cloud.twa",
-      "sha256_cert_fingerprints": ["00:A6:B5:D9:F5:62:93:75:13:55:E4:43:76:00:23:1B:21:12:0C:B4:D5:AF:11:BA:40:16:DF:8C:C7:BC:8B:33"]
+      "package_name": "io.github.faragmoftah2010_cloud.transcribe2",
+      "sha256_cert_fingerprints": ["52:F3:48:60:75:07:42:B3:61:4C:AB:C8:80:53:F4:26:18:07:5B:3A:C3:47:89:05:BB:41:17:DD:EA:1B:2A:A3"]
     }
   }
 ]
